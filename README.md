@@ -61,8 +61,9 @@ const tanbirul = {
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&perline=6" alt="Databases" />
   &nbsp;
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" height="48" alt="Oracle" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="48" alt="SQL Server" title="SQL Server" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="48" alt="Oracle" title="Oracle" />
 </p>
 
 <p align="center"><b>Tools & Platforms</b></p>
@@ -130,7 +131,7 @@ const tanbirul = {
       <h3>📚 <a href="https://github.com/Tanbirul99">Book Review Site</a></h3>
       <p>Fully API-driven review & rating platform with two user roles, upvotes and <b>token-based authentication</b>.</p>
       <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" />
       <img src="https://img.shields.io/badge/3--Tier-1E293B?style=flat-square" />
     </td>
   </tr>
@@ -165,8 +166,8 @@ const tanbirul = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tanbirul99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanbirul99&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tanbirul99&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&border_color=0D1117" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tanbirul99&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&border_color=0D1117" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -174,7 +175,7 @@ const tanbirul = {
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tanbirul99&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=ffffff&area=true" alt="Contribution graph" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tanbirul99&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&border_color=0D1117" alt="Contribution graph" />
 </p>
 
 ---
