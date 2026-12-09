@@ -96,59 +96,74 @@ const tanbirul = {
 
 ## 🚀 Featured Projects
 
-<!-- TIP: replace each link below with the project's own repo URL -->
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌾 <a href="https://github.com/Tanbirul99">GramBajar</a></h3>
-      <p>Full-stack e-commerce platform connecting <b>farmers directly with consumers</b> for fair pricing and fresh produce delivery. JWT/NextAuth auth, email notifications and analytics dashboards.</p>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
-      <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-      <img src="https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui" />
-      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎟️ <a href="https://github.com/Tanbirul99">Event Booking System</a></h3>
-      <p>Browse, book and manage events with <b>admin/user roles</b>, seat-booking restrictions and <b>real-time availability</b> updates.</p>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
-      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤝 <a href="https://github.com/Tanbirul99">Volunteer Coordination System</a></h3>
-      <p>Scalable volunteer management platform with <b>role-based access control</b> and secure authentication.</p>
-      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/Tanbirul99">Book Review Site</a></h3>
-      <p>Fully API-driven review & rating platform with two user roles, upvotes and <b>token-based authentication</b>.</p>
-      <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" />
-      <img src="https://img.shields.io/badge/3--Tier-1E293B?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌍 <a href="https://github.com/Tanbirul99/TourAgency">TourAgency</a></h3>
-      <p>Travel planning platform with an attractive landing page and a fully <b>responsive</b>, user-friendly interface.</p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ <a href="https://github.com/Tanbirul99/LiveForecast">LiveForecast</a></h3>
-      <p>Real-time weather app showing live temperature and humidity for any location via a REST weather API.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/REST_API-00A98F?style=flat-square" />
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🕷️ <a href="https://github.com/Tanbirul99/website-crawler-2027">Website Crawler 2027</a></h3>
+<p align="center"><sub><b>AI · Web Crawling · RAG</b></sub></p>
+<p>Turns any website into an <b>LLM-ready knowledge base</b> (Markdown, <code>llms.txt</code>, RAG chunks) plus a plain-language, <b>citation-backed report</b> in English or Bangla. Polite crawler, SSRF-safe fetcher and a free AI provider chain, all running at <b>$0</b>.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+</p>
+<p align="center">
+<a href="https://website-crawler-2027.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/Tanbirul99/website-crawler-2027"><img src="https://img.shields.io/badge/Source-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🎟️ <a href="https://github.com/Tanbirul99/eventier-clock">Eventier Clock</a></h3>
+<p align="center"><sub><b>Full Stack · Event Booking</b></sub></p>
+<p>Event discovery and <b>ticket booking platform</b>. Visitors search and filter events, users book and cancel tickets from their dashboard, and <b>admins</b> create, publish and manage events with booking statistics. One-click demo logins included.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/Auth.js-7C3AED?style=flat-square&logo=auth0&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+</p>
+<p align="center">
+<a href="https://eventier-clock.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/Tanbirul99/eventier-clock"><img src="https://img.shields.io/badge/Source-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🛒 <a href="https://github.com/Tanbirul99/ghorer-bazar-sadai">Ghorer Bazar Sadai</a></h3>
+<p align="center"><sub><b>Full Stack · E-commerce</b></sub></p>
+<p>Bangladeshi <b>grocery store</b> with cart, live stock checks and <b>Cash on Delivery</b> checkout in Taka (৳). Admins manage products, categories and orders, and a small <b>FastAPI recommender</b> powers "You may also like" suggestions.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+</p>
+<p align="center">
+<a href="https://github.com/Tanbirul99/ghorer-bazar-sadai"><img src="https://img.shields.io/badge/Source-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">☁️ <a href="https://github.com/Tanbirul99/LiveForecast">LiveForecast</a></h3>
+<p align="center"><sub><b>Frontend · Weather</b></sub></p>
+<p>Lightweight <b>weather web app</b> that shows the current weather for any city, pulling live data from a <b>REST weather API</b> into a clean, responsive interface.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/REST_API-00A98F?style=flat-square" />
+</p>
+<p align="center">
+<a href="https://github.com/Tanbirul99/LiveForecast"><img src="https://img.shields.io/badge/Source-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+</td>
+</tr>
 </table>
 
 <details>
