@@ -69,8 +69,7 @@ const tanbirul = {
 <p align="center"><b>Tools & Platforms</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,figma,postman,vscode,vercel&perline=6" alt="Tools" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" height="48" alt="ERPNext" />
+  <img src="assets/erpnext.svg" height="48" alt="ERPNext" title="ERPNext" />
 </p>
 
 <p align="center">
